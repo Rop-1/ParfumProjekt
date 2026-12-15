@@ -3,17 +3,122 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MGT perfumes</title>
+    <title>MGT. Perfumes | Profil</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/account.css">
 </head>
-<body>
+<body class="bg">
     <header>
+        <div class="container d-flex align-items-center justify-content-between">
+            <div><a href="index.html" class="fs-3 text-decoration-none text-white">MGT.</a></div>
+            <div>
+                <a role="button" class="text-decoration-none text-white fs-3"><i class="bi bi-list"></i></a>
+                <a role="button" class="text-decoration-none text-white fs-3"><i class="bi bi-x-lg d-none"></i></a>
+            </div>
+        </div>
+        <nav class="d-flex justify-content-center align-items-center w-100 pt-4">
+            <ul class="list-unstyled text-center m-0">
+                <li class="py-2"><a href="index.html" title="Főoldal" class="text-decoration-none text-white fs-3">Főoldal</a></li>
+                <li class="py-2"><a href="collections.html" title="Kollekció" class="text-decoration-none text-white fs-3">Kollekció</a></li>
+                <li class="py-2"><a href="contact.html" title="Kontakt" class="text-decoration-none text-white fs-3">Kontakt</a></li>
+                <li class="py-2"><a href="profile.html" title="Profil" class="text-decoration-none text-white fs-3">Profil</a></li>
+            </ul>
+        </nav>
+    </header>    
+    <main class="profile-main container text-white">
+        <nav aria-label="Oldal útvonala">
+            <ol class="breadcrumb profile-breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html">Főoldal</a></li>
+                <li class="breadcrumb-item active text-white" aria-current="page">Profil</li>
+            </ol>
+        </nav>
 
-    </header>
-    <main>
+        <h1 class="profile-title mb-4">Profil</h1>
+        <div class="profile-loader text-center py-4" role="status">
+            <span class="spinner-border" aria-hidden="true"></span>
+            <span class="visually-hidden">Profilok betöltése…</span>
+        </div>
+        <p class="profile-status" role="status" hidden></p>
+        <div class="row gy-4 profile-content" hidden>
+            <aside class="col-lg-4">
+                <label class="d-block" data-bs-theme="dark">
+                    Mintaprofil
+                    <select class="form-select account-field profile-select mt-1"></select>
+                </label>
+                <button class="profile-start hero-action bg-white text-black border-0 mt-3" type="button">Indítás</button>
+                <p class="profile-active mt-3 mb-0" role="status" hidden></p>
+                <dl class="profile-facts" hidden>
+                    <div>
+                        <dt>Rendelések száma</dt>
+                        <dd class="profile-order-count"></dd>
+                    </div>
+                    <div>
+                        <dt>Rendelések összege</dt>
+                        <dd class="profile-order-total"></dd>
+                    </div>
+                </dl>
+            </aside>
 
+            <section class="col-lg-8 profile-orders-section" hidden>
+                <h2 class="h4 mb-3">Rendelések összegzése</h2>
+                <p class="profile-empty" hidden>Ehhez a profilhoz még nincs rendelés.</p>
+                <div class="profile-orders row row-cols-1 row-cols-md-2 g-3"></div>
+            </section>
+        </div>
+
+        <template class="profile-order-template">
+            <div class="col">
+                <article class="profile-order h-100">
+                    <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-2">
+                        <h3 class="profile-order-title h5 m-0"></h3>
+                        <p class="profile-order-amount mb-0"></p>
+                    </div>
+                    <ul class="profile-order-items list-unstyled m-0"></ul>
+                </article>
+            </div>
+        </template>
     </main>
     <footer>
-        
+        <div class="container text-white">
+            <div class="row gy-3">
+                <div class="col-lg-3">
+                    <p class="fs-3 text-uppercase">Mgt.</p>
+                    <p class="f-leiras">Niche parfümök széles kínálata, egyedi parfümkészítés és webshop más nagy márkák parfümjeivel!</p>
+                </div>
+                <div class="col-lg-7">
+                    <div class="d-flex flex-wrap column-gap-4">
+                        <ul class="list-unstyled">
+                            <li class="pb-3"><a href="index.html" title="Főoldal" class="text-decoration-none text-white">Főoldal</a></li>
+                            <li class="pb-3"><a href="collections.html" title="Kollekció" class="text-decoration-none text-white">Kollekció</a></li>
+                            <li class="pb-3"><a href="contact.html" title="Kontakt" class="text-decoration-none text-white">Kontakt</a></li>
+                            <li><a href="profile.html" title="Profil" class="text-decoration-none text-white">Profil</a></li>
+                        </ul>
+                        <ul class="list-unstyled">
+                            <li class="pb-3"><a href="#" title="Visszatérítési szabályzat" class="text-decoration-none text-white">Visszatérítési szabályzat</a></li>
+                            <li class="pb-3"><a href="#" title="Szállítási szabályzat" class="text-decoration-none text-white">Szállítási szabályzat</a></li>
+                            <li class="pb-3"><a href="#" title="ÁSZF" class="text-decoration-none text-white">ÁSZF</a></li>
+                            <li class="pb-3"><a href="#" title="Adatkezelési Tájékoztató" class="text-decoration-none text-white">Adatkezelési Tájékoztató</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <ul class="list-unstyled d-flex">
+                        <li class="pe-3"><a href="#" target="_blank" class="text-white"><i class="bi bi-instagram"></i></a></li>
+                        <li class="pe-3"><a href="#" target="_blank" class="text-white"><i class="bi bi-facebook"></i></a></li>
+                        <li class="pe-3"><a href="#" target="_blank" class="text-white"><i class="bi bi-twitter"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row">
+                <p class="text-center">&copy; 2026, MGT. Perfumes &bull; Minden jog fenntartva!</p>
+            </div>
+        </div>
     </footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/mgt-profilok.js"></script>
+    <script src="js/profile.js"></script>
 </body>
 </html>

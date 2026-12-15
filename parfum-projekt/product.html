@@ -3,17 +3,138 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MGT perfumes</title>
+    <title class="product-page"> - MGT.</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/shop.css">
 </head>
-<body>
+<body class="bg">
     <header>
+        <div class="container d-flex align-items-center justify-content-between">
+            <div><a href="index.html" class="fs-3 text-decoration-none text-white">MGT.</a></div>
+            <div>
+                <a role="button" class="text-decoration-none text-white fs-3"><i class="bi bi-list"></i></a>
+                <a role="button" class="text-decoration-none text-white fs-3"><i class="bi bi-x-lg d-none"></i></a>
+            </div>
+        </div>
+        <nav class="d-flex justify-content-center align-items-center w-100 pt-4">
+            <ul class="list-unstyled text-center m-0">
+                <li class="py-2"><a href="index.html" title="Főoldal" class="text-decoration-none text-white fs-3">Főoldal</a></li>
+                <li class="py-2"><a href="collections.html" title="Kollekció" class="text-decoration-none text-white fs-3">Kollekció</a></li>
+                <li class="py-2"><a href="contact.html" title="Kontakt" class="text-decoration-none text-white fs-3">Kontakt</a></li>
+                <li class="py-2"><a href="profile.html" title="Profil" class="text-decoration-none text-white fs-3">Profil</a></li>
+            </ul>
+        </nav>
+    </header>    
+    <main class="product-main container text-white">
+        <a class="d-inline-flex align-items-center gap-2 mb-4" href="collections.html">
+            <i class="bi bi-arrow-left" aria-hidden="true"></i> Vissza a kollekcióhoz
+        </a>
+        <div class="page-loader d-none text-center py-4" role="status">
+            <span class="spinner-border" aria-hidden="true"></span>
+            <span class="visually-hidden">Parfüm betöltése…</span>
+        </div>
+        <p class="product-status" role="status"></p>
+        <article class="product-container" hidden>
+            <div class="row gy-4 align-items-center">
+                <div class="col-lg-6">
+                    <figure class="product-photo position-relative d-flex align-items-center justify-content-center overflow-hidden border border-white border-opacity-10 m-0">
+                        <img class="product-image position-absolute top-0 start-0 w-100 h-100 object-fit-contain bg-white" alt="" width="640" height="640" hidden>
+                        <span class="photo-placeholder small text-center text-white opacity-75 p-2">A kép nem érhető el.</span>
+                    </figure>
+                </div>
+                <div class="col-lg-6 px-md-4">
+                    <nav aria-label="Oldal útvonala">
+                        <ol class="breadcrumb small mb-4">
+                            <li class="breadcrumb-item"><a class="text-reset" href="index.html">Főoldal</a></li>
+                            <li class="breadcrumb-item"><a class="text-reset" href="collections.html">Kollekció</a></li>
+                            <li class="breadcrumb-item active text-white product-folder" aria-current="page"></li>
+                        </ol>
+                    </nav>
+                    <p class="product-house mb-2"></p>
+                    <h1 class="product-name mb-3"></h1>
+                    <dl class="product-facts mt-4 mb-0">
+                        <div class="row g-0 align-items-baseline border-bottom border-white border-opacity-10 py-2">
+                            <dt class="col-4">Illatcsalád</dt>
+                            <dd class="product-family col mb-0"></dd>
+                        </div>
+                        <div class="row g-0 align-items-baseline border-bottom border-white border-opacity-10 py-2">
+                            <dt class="col-4">Típus</dt>
+                            <dd class="product-gender col mb-0"></dd>
+                        </div>
+                        <div class="product-year-row row g-0 align-items-baseline border-bottom border-white border-opacity-10 py-2">
+                            <dt class="col-4">Megjelenés</dt>
+                            <dd class="product-year col mb-0"></dd>
+                        </div>
+                    </dl>
+                    <form class="order-form mt-4" method="post">
+                        <p class="mb-2">Tesztár: <strong class="order-price"></strong></p>
+                        <label class="order-quantity d-block mb-3">
+                            Darabszám
+                            <input class="form-control mt-1" type="number" name="darab" value="1" min="1" max="20" required>
+                        </label>
+                        <button class="hero-action bg-white text-black border-0 order-send" type="button">Megrendelés</button>
+                        <a class="order-profile-link text-white ms-2" href="profile.html" hidden>Válassz aktív profilt</a>
+                        <p class="order-status mt-2 mb-0" role="status"></p>
+                    </form>
+                </div>
+            </div>
 
-    </header>
-    <main>
-
+            <div class="row gy-4 mt-4 pt-3 border-top border-white border-opacity-10">
+                <section class="col-lg-6">
+                    <h2 class="h4">Fedezd fel az illatot</h2>
+                    <p class="product-character" lang="en"></p>
+                </section>
+                <section class="col-lg-6">
+                    <h2 class="h4">Illatjegyek</h2>
+                    <p class="product-notes" lang="en"></p>
+                    <h3 class="h5">Fő akkordok</h3>
+                    <p class="product-accords mb-0" lang="en"></p>
+                </section>
+            </div>
+        </article>
     </main>
     <footer>
-        
+        <div class="container text-white">
+            <div class="row gy-3">
+                <div class="col-lg-3">
+                    <p class="fs-3 text-uppercase">Mgt.</p>
+                    <p class="f-leiras">Niche parfümök széles kínálata, egyedi parfümkészítés és webshop más nagy márkák parfümjeivel!</p>
+                </div>
+                <div class="col-lg-7">
+                    <div class="d-flex flex-wrap column-gap-4">
+                        <ul class="list-unstyled">
+                            <li class="pb-3"><a href="index.html" title="Főoldal" class="text-decoration-none text-white">Főoldal</a></li>
+                            <li class="pb-3"><a href="collections.html" title="Kollekció" class="text-decoration-none text-white">Kollekció</a></li>
+                            <li class="pb-3"><a href="contact.html" title="Kontakt" class="text-decoration-none text-white">Kontakt</a></li>
+                            <li><a href="profile.html" title="Profil" class="text-decoration-none text-white">Profil</a></li>
+                        </ul>
+                        <ul class="list-unstyled">
+                            <li class="pb-3"><a href="#" title="Visszatérítési szabályzat" class="text-decoration-none text-white">Visszatérítési szabályzat</a></li>
+                            <li class="pb-3"><a href="#" title="Szállítási szabályzat" class="text-decoration-none text-white">Szállítási szabályzat</a></li>
+                            <li class="pb-3"><a href="#" title="ÁSZF" class="text-decoration-none text-white">ÁSZF</a></li>
+                            <li class="pb-3"><a href="#" title="Adatkezelési Tájékoztató" class="text-decoration-none text-white">Adatkezelési Tájékoztató</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <ul class="list-unstyled d-flex">
+                        <li class="pe-3"><a href="#" target="_blank" class="text-white"><i class="bi bi-instagram"></i></a></li>
+                        <li class="pe-3"><a href="#" target="_blank" class="text-white"><i class="bi bi-facebook"></i></a></li>
+                        <li class="pe-3"><a href="#" target="_blank" class="text-white"><i class="bi bi-twitter"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row">
+                <p class="text-center">&copy; 2026, MGT. Perfumes &bull; Minden jog fenntartva!</p>
+                <p class="catalog-source text-center"><a href="https://10ml.com/perfume-api">Data: 10ML Fragrance Index</a></p>
+            </div>
+        </div>
     </footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/parfumok.js"></script>
+    <script src="js/profile.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>
