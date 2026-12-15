@@ -3,17 +3,125 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MGT perfumes</title>
+    <title>MGT. - Collections</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/shop.css">
 </head>
-<body>
+<body class="bg">
     <header>
-
-    </header>
-    <main>
-
+        <div class="container d-flex align-items-center justify-content-between">
+            <div><a href="index.html" class="fs-3 text-decoration-none text-white">MGT.</a></div>
+            <div>
+                <a role="button" class="text-decoration-none text-white fs-3"><i class="bi bi-list"></i></a>
+                <a role="button" class="text-decoration-none text-white fs-3"><i class="bi bi-x-lg d-none"></i></a>
+            </div>
+        </div>
+        <nav class="d-flex justify-content-center align-items-center w-100 pt-4">
+            <ul class="list-unstyled text-center m-0">
+                <li class="py-2"><a href="index.html" title="Főoldal" class="text-decoration-none text-white fs-3">Főoldal</a></li>
+                <li class="py-2"><a href="collections.html" title="Kollekció" class="text-decoration-none text-white fs-3">Kollekció</a></li>
+                <li class="py-2"><a href="contact.html" title="Kontakt" class="text-decoration-none text-white fs-3">Kontakt</a></li>
+                <li class="py-2"><a href="profile.html" title="Profil" class="text-decoration-none text-white fs-3">Profil</a></li>
+            </ul>
+        </nav>
+    </header>    
+    <main class="collection-main text-white">
+        <div class="container">
+            <div class="collection-tools row g-2 align-items-center mb-4">
+                <h1 class="col-12 col-md-4 order-md-2 text-center fs-3 mb-0">Kollekció</h1>
+                <div class="col-7 col-md-4 order-md-1">
+                    <a class="btn btn-light hero-action d-inline-flex align-items-center gap-2 rounded-0" href="parfum-keszites.html">
+                        <i class="bi bi-droplet" aria-hidden="true"></i> Parfüm készítés
+                    </a>
+                </div>
+                <div class="col-5 col-md-4 order-md-3 text-end">
+                    <button class="collection-filter btn btn-light hero-action d-inline-flex align-items-center gap-2 rounded-0" type="button" data-bs-toggle="modal" data-bs-target=".collection-filter-modal" aria-haspopup="dialog">
+                        <i class="bi bi-funnel" aria-hidden="true"></i> Szűrés
+                    </button>
+                </div>
+            </div>
+            <div class="page-loader d-none text-center py-4" role="status">
+                <span class="spinner-border" aria-hidden="true"></span>
+                <span class="visually-hidden">Parfümök betöltése…</span>
+            </div>
+            <p class="catalog-status" role="status" hidden>Nincs a feltételeknek megfelelő parfüm.</p>
+            <div class="product-list row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3"></div>
+            <div class="modal fade collection-filter-modal" tabindex="-1" aria-label="Szűrés" aria-hidden="true" data-bs-theme="dark">
+                <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                    <form class="modal-content filter-form">
+                        <div class="modal-header">
+                            <h2 class="modal-title fs-4">Szűrés</h2>
+                            <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Bezárás"></button>
+                        </div>
+                        <div class="modal-body d-flex flex-column gap-3">
+                            <label>
+                                Parfüm vagy márka neve
+                                <input class="form-control mt-1" type="search" name="kereses">
+                            </label>
+                            <label>
+                                Illat típusa
+                                <select class="form-select mt-1" name="tipus">
+                                    <option value="">Mindegy</option>
+                                    <option value="women">Női</option>
+                                    <option value="men">Férfi</option>
+                                    <option value="unisex">Uniszex</option>
+                                </select>
+                            </label>
+                            <label>
+                                Illatcsalád
+                                <input class="form-control mt-1" type="search" name="illatcsalad" placeholder="pl. amber">
+                            </label>
+                        </div>
+                        <div class="modal-footer">
+                            <button class="btn btn-outline-light filter-clear" type="button">Szűrés törlése</button>
+                            <button class="btn btn-light filter-apply" type="button">Találatok mutatása</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
     </main>
     <footer>
-        
+        <div class="container text-white">
+            <div class="row gy-3">
+                <div class="col-lg-3">
+                    <p class="fs-3 text-uppercase">Mgt.</p>
+                    <p class="f-leiras">Niche parfümök széles kínálata, egyedi parfümkészítés és webshop más nagy márkák parfümjeivel!</p>
+                </div>
+                <div class="col-lg-7">
+                    <div class="d-flex flex-wrap column-gap-4">
+                        <ul class="list-unstyled">
+                            <li class="pb-3"><a href="index.html" title="Főoldal" class="text-decoration-none text-white">Főoldal</a></li>
+                            <li class="pb-3"><a href="collections.html" title="Kollekció" class="text-decoration-none text-white">Kollekció</a></li>
+                            <li class="pb-3"><a href="contact.html" title="Kontakt" class="text-decoration-none text-white">Kontakt</a></li>
+                            <li><a href="profile.html" title="Profil" class="text-decoration-none text-white">Profil</a></li>
+                        </ul>
+                        <ul class="list-unstyled">
+                            <li class="pb-3"><a href="#" title="Visszatérítési szabályzat" class="text-decoration-none text-white">Visszatérítési szabályzat</a></li>
+                            <li class="pb-3"><a href="#" title="Szállítási szabályzat" class="text-decoration-none text-white">Szállítási szabályzat</a></li>
+                            <li class="pb-3"><a href="#" title="ÁSZF" class="text-decoration-none text-white">ÁSZF</a></li>
+                            <li class="pb-3"><a href="#" title="Adatkezelési Tájékoztató" class="text-decoration-none text-white">Adatkezelési Tájékoztató</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <ul class="list-unstyled d-flex">
+                        <li class="pe-3"><a href="#" target="_blank" class="text-white"><i class="bi bi-instagram"></i></a></li>
+                        <li class="pe-3"><a href="#" target="_blank" class="text-white"><i class="bi bi-facebook"></i></a></li>
+                        <li class="pe-3"><a href="#" target="_blank" class="text-white"><i class="bi bi-twitter"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row">
+                <p class="text-center">&copy; 2026, MGT. Perfumes &bull; Minden jog fenntartva!</p>
+                <p class="catalog-source text-center"><a href="https://10ml.com/perfume-api">Data: 10ML Fragrance Index</a></p>
+            </div>
+        </div>
     </footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/parfumok.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>
