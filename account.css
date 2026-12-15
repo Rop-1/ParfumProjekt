@@ -1,0 +1,108 @@
+.contact-main {
+    padding-block: 3rem;
+}
+
+.contact-content {
+    max-width: 760px;
+}
+
+.contact-title {
+    margin-bottom: 1.5rem;
+    font-size: 4rem;
+    font-weight: 700;
+    line-height: 1.05;
+    text-transform: uppercase;
+}
+
+.account-field {
+    color: #fff;
+    color-scheme: dark;
+    background-color: #211012;
+    border-color: #76575b;
+    border-radius: 0;
+}
+
+.account-field::placeholder {
+    color: #c7aeb1;
+}
+
+.account-field:focus {
+    color: #fff;
+    background-color: #211012;
+    border-color: #d7bec1;
+    box-shadow: none;
+    outline: 1px solid #d7bec1;
+}
+
+
+.profile-main {
+    display: block;
+    padding-block: 2rem;
+    background: none;
+}
+
+.profile-breadcrumb {
+    --bs-breadcrumb-divider-color: #d7bec1;
+    font-size: .875rem;
+}
+
+.profile-breadcrumb a {
+    color: inherit;
+}
+
+.profile-title {
+    font-size: 3.75rem;
+    font-weight: 700;
+    line-height: 1.08;
+}
+
+.profile-facts {
+    margin: 1.5rem 0 0;
+}
+
+.profile-facts div {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: .75rem;
+    padding-block: .65rem;
+    border-bottom: 1px solid #ffffff26;
+}
+
+.profile-facts dt,
+.profile-order-items {
+    color: #d7bec1;
+    font-size: .9375rem;
+}
+
+.profile-facts dd {
+    margin: 0;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.profile-order {
+    padding: 1rem;
+    border: 1px solid #ffffff26;
+    background: #1c0c0e;
+}
+
+.profile-order-amount {
+    font-weight: 700;
+}
+
+.profile-order-items li + li {
+    margin-top: .375rem;
+}
+
+@media (max-width: 767px) {
+    .contact-main {
+        padding-block: 2rem;
+    }
+
+    .contact-title,
+    .profile-title {
+        font-size: 2.25rem;
+    }
+
+}
